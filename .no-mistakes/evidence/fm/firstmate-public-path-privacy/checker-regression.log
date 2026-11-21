@@ -1,0 +1,10 @@
+FM_TEST_BEGIN 2026-11-21T14:36:45Z tests/fm-public-text-check.test.sh family=unclassified expected_gate_skip=none
+ok - private references are rejected without disclosure or mutation
+ok - repository paths, public URLs, system examples and useful facts survive
+ok - both generated delivery paths execute the same publication policy
+ok - answer and followup refuse private text before their publication boundary
+FM_TEST_END 2026-11-21T14:36:49Z tests/fm-public-text-check.test.sh exit=0 duration_ms=3255 gate_skip=false
+FM_TEST_SUMMARY total=1 failed=0 skipped_gate=0 duration_ms=3336
+FM_TEST_SUMMARY_FAMILY family=unclassified count=1 duration_ms=3255 failed=0
+FM_TEST_SLOWEST rank=1 script=tests/fm-public-text-check.test.sh duration_ms=3255
+fm-test-run: wrote timing artifact: <evidence-dir>/checker-regression-timing.json

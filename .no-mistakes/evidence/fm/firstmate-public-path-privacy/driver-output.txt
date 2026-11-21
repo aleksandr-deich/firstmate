@@ -1,0 +1,20 @@
+PASS: Checker rejects concrete private paths and adversarial local URLs without mutation or disclosure
+PASS: Checker accepts narrowed generic examples, public URL components, and factual evidence through file and stdin
+PASS: Both generated ship briefs deliver an executable publication command that rejects private proof and accepts safe facts
+PASS: Relay answer and followup dry-runs reject unsafe text before outbox creation and retain exact clean payloads
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55635)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "<evidence-dir>/drive-publication.py", line 134, in handle
+    assert authority in ['CONNECT api.github.com:443 HTTP/1.1','CONNECT github.com:443 HTTP/1.1'], authority
+AssertionError: CONNECT cafe.github.com:443 HTTP/1.1
+----------------------------------------
+PASS: Real gh plus localhost TLS forge: unsafe GitHub titles and bodies refuse, corrected clean text records and arms both delivery modes
+PASS: Real gh plus localhost TLS forge: unavailable or incomplete title/body refuses both modes unchanged with retry guidance
+Disposable lab removed; local forge stopped.

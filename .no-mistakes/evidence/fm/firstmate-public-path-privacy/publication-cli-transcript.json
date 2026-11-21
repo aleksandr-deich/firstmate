@@ -1,0 +1,966 @@
+[
+  {
+    "step": "refuse-private-0",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-1",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-2",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-3",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-4",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-5",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-6",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-7",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-8",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-9",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-10",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-11",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-12",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-13",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-14",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-15",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-16",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-17",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-18",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-19",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-20",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-21",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-22",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-23",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-24",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-25",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-26",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-27",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-28",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-29",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-30",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "refuse-private-31",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "accept-safe-file",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/outgoing.md"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "step": "accept-safe-stdin",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "-"
+    ],
+    "input": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "step": "unreadable-input",
+    "command": [
+      "<code-root>/bin/fm-public-text-check.sh",
+      "<disposable>/missing.md"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text is unreadable\n"
+  },
+  {
+    "step": "generate-direct-PR",
+    "command": [
+      "<code-root>/bin/fm-brief.sh",
+      "privacy-direct-PR",
+      "synthetic-example",
+      "--mode",
+      "direct-PR"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "scaffolded: <disposable>~/privacy-direct-PR/brief.md (ship, mode=direct-PR; replace {TASK} and {FIRSTMATE_SPEC})\n",
+    "stderr": ""
+  },
+  {
+    "step": "generated-refuse-direct-PR",
+    "command": [
+      "bash",
+      "-c",
+      "<code-root>/bin/fm-public-text-check.sh -"
+    ],
+    "input": "Private proof: ~/private/report.md\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "generated-accept-direct-PR",
+    "command": [
+      "bash",
+      "-c",
+      "<code-root>/bin/fm-public-text-check.sh -"
+    ],
+    "input": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "step": "generate-no-mistakes",
+    "command": [
+      "<code-root>/bin/fm-brief.sh",
+      "privacy-no-mistakes",
+      "synthetic-example",
+      "--mode",
+      "no-mistakes"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "scaffolded: <disposable>~/privacy-no-mistakes/brief.md (ship, mode=no-mistakes; replace {TASK} and {FIRSTMATE_SPEC})\n",
+    "stderr": ""
+  },
+  {
+    "step": "generated-refuse-no-mistakes",
+    "command": [
+      "bash",
+      "-c",
+      "<code-root>/bin/fm-public-text-check.sh -"
+    ],
+    "input": "Private proof: ~/private/report.md\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "generated-accept-no-mistakes",
+    "command": [
+      "bash",
+      "-c",
+      "<code-root>/bin/fm-public-text-check.sh -"
+    ],
+    "input": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "step": "relay-refuse-answer",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-answer",
+      "-"
+    ],
+    "input": "Private proof: ~/private/report.md\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-refuse-answer",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-answer",
+      "-"
+    ],
+    "input": "Evidence: http://reader:p*ss@192.168.1.20/report\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-refuse-answer",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-answer",
+      "-"
+    ],
+    "input": "Evidence: http://0.0.0.0:8000/report\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-refuse-answer",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-answer",
+      "-"
+    ],
+    "input": "Evidence: http://[::]:8000/report\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-refuse-answer",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-answer",
+      "-"
+    ],
+    "input": "Evidence: http://[::ffff:0:0]/report\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-clean-answer",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-answer",
+      "--receipt-file",
+      "<evidence-dir>/relay-answer-receipt.json",
+      "-"
+    ],
+    "input": "Benchmark: 50 iterations passed with zero oracle mismatches.\n",
+    "exit": 0,
+    "stdout": "synthetic-answer\n",
+    "stderr": "fm-x-reply: DRY RUN - would POST to http://127.0.0.1:9/connector/answer (recorded: state/x-outbox/synthetic-answer.json): Benchmark: 50 iterations passed with zero oracle mismatches.\n"
+  },
+  {
+    "step": "relay-refuse-followup",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-followup",
+      "--followup",
+      "-"
+    ],
+    "input": "Private proof: ~/private/report.md\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-refuse-followup",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-followup",
+      "--followup",
+      "-"
+    ],
+    "input": "Evidence: http://reader:p*ss@192.168.1.20/report\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-refuse-followup",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-followup",
+      "--followup",
+      "-"
+    ],
+    "input": "Evidence: http://0.0.0.0:8000/report\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-refuse-followup",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-followup",
+      "--followup",
+      "-"
+    ],
+    "input": "Evidence: http://[::]:8000/report\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-refuse-followup",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-followup",
+      "--followup",
+      "-"
+    ],
+    "input": "Evidence: http://[::ffff:0:0]/report\n",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\n"
+  },
+  {
+    "step": "relay-clean-followup",
+    "command": [
+      "<code-root>/bin/fm-x-reply.sh",
+      "synthetic-followup",
+      "--followup",
+      "--receipt-file",
+      "<evidence-dir>/relay-followup-receipt.json",
+      "-"
+    ],
+    "input": "Benchmark: 50 iterations passed with zero oracle mismatches.\n",
+    "exit": 0,
+    "stdout": "synthetic-followup\n",
+    "stderr": "fm-x-reply: DRY RUN - would POST to http://127.0.0.1:9/connector/followup (recorded: state/x-outbox/synthetic-followup.json): Benchmark: 50 iterations passed with zero oracle mismatches.\n"
+  },
+  {
+    "step": "ephemeral-local-tls",
+    "command": [
+      "openssl",
+      "req",
+      "-x509",
+      "-newkey",
+      "rsa:2048",
+      "-nodes",
+      "-keyout",
+      "<disposable>/key.pem",
+      "-out",
+      "<disposable>/cert.pem",
+      "-days",
+      "1",
+      "-subj",
+      "/CN=api.github.com",
+      "-addext",
+      "subjectAltName=DNS:api.github.com,DNS:github.com"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "",
+    "stderr": ".......+.+..+.......+...+..+.+..................+..+..........+++++++++++++++++++++++++++++++++++++++*...+....+.....+....+..+.......+...........+.+.....+++++++++++++++++++++++++++++++++++++++*...............+.........+......+...+..+..................+.+..+...+.+..............+.+...+..+.............+......+.........+........+.............+..+...+....+...+..+.+............+..............+...+............+....+.........+..+......+....+...+..+...+.+............+.....+...+....+..+.+.................+.+......+.....+.........+....+...+...+..+...+.......+..+.+...........+.........+....+.....+.+......+......+...............+...+..+....+...........+...+....+...........+....+............+...+.....+...+...+....+.....+.+.....+.+.....+..........+......+.....+...+.........+.............+.....+...+.......+...++++++\n..................+...+...+...+.+...+........+.........+.+...+.....+.+......+..+......+.........+...+++++++++++++++++++++++++++++++++++++++*..+.....+......+.............+......+..+...+....+.....+.......+...+...+.........+.....+...+.+.....+............+....+.....+.........+...................+..+++++++++++++++++++++++++++++++++++++++*...+..++++++\n-----\n"
+  },
+  {
+    "step": "real-gh-local-forge-probe",
+    "command": [
+      "gh",
+      "pr",
+      "view",
+      "https://github.com/example/repo/pull/37",
+      "--json",
+      "title,body"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "{\"body\":\"50 iterations passed with zero oracle mismatches.\",\"title\":\"Synthetic benchmark validation\"}\n",
+    "stderr": ""
+  },
+  {
+    "step": "git",
+    "command": [
+      "git",
+      "init",
+      "-b",
+      "main",
+      "<disposable>/repo"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "Initialized empty Git repository in <disposable>/repo/.git/\n",
+    "stderr": ""
+  },
+  {
+    "step": "git",
+    "command": [
+      "git",
+      "-C",
+      "<disposable>/repo",
+      "-c",
+      "user.name=Synthetic",
+      "-c",
+      "user.email=synthetic@example.invalid",
+      "commit",
+      "--allow-empty",
+      "-m",
+      "Synthetic readiness fixture"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "[main (root-commit) 5fe5d11] Synthetic readiness fixture\n",
+    "stderr": ""
+  },
+  {
+    "step": "git",
+    "command": [
+      "git",
+      "init",
+      "--bare",
+      "<disposable>/remote.git"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "Initialized empty Git repository in <disposable>/remote.git/\n",
+    "stderr": "hint: Using 'master' as the name for the initial branch. This default branch name\nhint: will change to \"main\" in Git 3.0. To configure the initial branch name\nhint: to use in all of your new repositories, which will suppress this warning,\nhint: call:\nhint:\nhint: \tgit config --global init.defaultBranch <name>\nhint:\nhint: Names commonly chosen instead of 'master' are 'main', 'trunk' and\nhint: 'development'. The just-created branch can be renamed via this command:\nhint:\nhint: \tgit branch -m <name>\nhint:\nhint: Disable this message with \"git config set advice.defaultBranchName false\"\n"
+  },
+  {
+    "step": "git",
+    "command": [
+      "git",
+      "-C",
+      "<disposable>/repo",
+      "remote",
+      "add",
+      "origin",
+      "<disposable>/remote.git"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "step": "git",
+    "command": [
+      "git",
+      "-C",
+      "<disposable>/repo",
+      "push",
+      "-u",
+      "origin",
+      "main"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "branch 'main' set up to track 'origin/main'.\n",
+    "stderr": "To <disposable>/remote.git\n * [new branch]      main -> main\n"
+  },
+  {
+    "step": "git",
+    "command": [
+      "git",
+      "-C",
+      "<disposable>/repo",
+      "rev-parse",
+      "HEAD"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1\n",
+    "stderr": ""
+  },
+  {
+    "step": "unreadable-direct-PR-outage",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: public PR text could not be read; readiness is unconfirmed; retry when the forge is available\n"
+  },
+  {
+    "step": "unreadable-direct-PR-malformed",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: public PR text could not be read; readiness is unconfirmed; retry when the forge is available\n"
+  },
+  {
+    "step": "flagged-direct-PR-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-direct-PR-title",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-direct-PR-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-direct-PR-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-direct-PR-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-direct-PR-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "corrected-clean-direct-PR",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "armed: state/synthetic.check.sh\n",
+    "stderr": "\u25cf\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\u25cf  WATCHER DOWN - SUPERVISION IS OFF\n\u25cf  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).\n\u25cf  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.\n\u25cf  This is a supervision warning only; the guarded operation WILL still run.\n\u25cf  repair a missing or failed watcher cycle with the Pi tool fm_watch_arm_pi, or restart Pi with -e <code-root>/.pi/extensions/fm-primary-turnend-guard.ts -e <code-root>/.pi/extensions/fm-primary-pi-watch.ts if the extensions are not loaded.\n\u25cf\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n"
+  },
+  {
+    "step": "unreadable-no-mistakes-outage",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: public PR text could not be read; readiness is unconfirmed; retry when the forge is available\n"
+  },
+  {
+    "step": "unreadable-no-mistakes-malformed",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: public PR text could not be read; readiness is unconfirmed; retry when the forge is available\n"
+  },
+  {
+    "step": "flagged-no-mistakes-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-no-mistakes-title",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-no-mistakes-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-no-mistakes-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-no-mistakes-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "flagged-no-mistakes-body",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "error: publication text contains a local or private reference at line 2; retain evidence privately and supply public facts or a verified public URL\nerror: public PR text must be corrected before reporting ready; original evidence stays private\n"
+  },
+  {
+    "step": "corrected-clean-no-mistakes",
+    "command": [
+      "<code-root>/bin/fm-pr-check.sh",
+      "synthetic",
+      "https://github.com/example/repo/pull/37"
+    ],
+    "input": null,
+    "exit": 0,
+    "stdout": "armed: state/synthetic.check.sh\n",
+    "stderr": "\u25cf\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\u25cf  WATCHER DOWN - SUPERVISION IS OFF\n\u25cf  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).\n\u25cf  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.\n\u25cf  This is a supervision warning only; the guarded operation WILL still run.\n\u25cf  repair a missing or failed watcher cycle with the Pi tool fm_watch_arm_pi, or restart Pi with -e <code-root>/.pi/extensions/fm-primary-turnend-guard.ts -e <code-root>/.pi/extensions/fm-primary-pi-watch.ts if the extensions are not loaded.\n\u25cf\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n"
+  }
+]

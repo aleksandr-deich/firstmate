@@ -1,0 +1,6 @@
+kind=ship
+mode=no-mistakes
+worktree=<disposable>/repo
+project=<disposable>/repo
+pr=https://github.com/example/repo/pull/37
+pr_head=5fe5d1121867429b2179e2e2ffe1ff8b511615f1

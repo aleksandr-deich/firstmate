@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "Checker rejects concrete private paths and adversarial local URLs without mutation or disclosure",
+    "result": "pass"
+  },
+  {
+    "scenario": "Checker accepts narrowed generic examples, public URL components, and factual evidence through file and stdin",
+    "result": "pass"
+  },
+  {
+    "scenario": "Both generated ship briefs deliver an executable publication command that rejects private proof and accepts safe facts",
+    "result": "pass"
+  },
+  {
+    "scenario": "Relay answer and followup dry-runs reject unsafe text before outbox creation and retain exact clean payloads",
+    "result": "pass"
+  },
+  {
+    "scenario": "Real gh plus localhost TLS forge: unsafe GitHub titles and bodies refuse, corrected clean text records and arms both delivery modes",
+    "result": "pass"
+  },
+  {
+    "scenario": "Real gh plus localhost TLS forge: unavailable or incomplete title/body refuses both modes unchanged with retry guidance",
+    "result": "pass"
+  }
+]

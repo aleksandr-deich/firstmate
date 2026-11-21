@@ -1,0 +1,6 @@
+{
+  "request_id": "synthetic-followup",
+  "endpoint": "followup",
+  "chunks": 1,
+  "dry_run": true
+}

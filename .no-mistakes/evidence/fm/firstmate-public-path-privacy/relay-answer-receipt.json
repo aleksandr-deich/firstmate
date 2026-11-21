@@ -1,0 +1,6 @@
+{
+  "request_id": "synthetic-answer",
+  "endpoint": "answer",
+  "chunks": 1,
+  "dry_run": true
+}

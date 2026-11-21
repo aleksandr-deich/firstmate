@@ -1,0 +1,665 @@
+[
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "50 iterations passed with zero oracle mismatches.",
+      "mode": "ok",
+      "head": ""
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "50 iterations passed with zero oracle mismatches.",
+      "mode": "outage",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "50 iterations passed with zero oracle mismatches.",
+      "mode": "outage",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "50 iterations passed with zero oracle mismatches.",
+      "mode": "malformed",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "50 iterations passed with zero oracle mismatches.",
+      "mode": "malformed",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Private proof: ~/private/report.md",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Private proof: ~/private/report.md",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Evidence: **http://192.168.1.20**",
+      "body": "50 iterations passed with zero oracle mismatches.",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Evidence: **http://192.168.1.20**",
+      "body": "50 iterations passed with zero oracle mismatches.",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://reader:p*ss@192.168.1.20/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://reader:p*ss@192.168.1.20/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://0.0.0.0:8000/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://0.0.0.0:8000/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://[::]:8000/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://[::]:8000/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://[::ffff:0:0]/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://[::ffff:0:0]/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {headRefOid,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "outage",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "outage",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "malformed",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "malformed",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Private proof: ~/private/report.md",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Private proof: ~/private/report.md",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Evidence: **http://192.168.1.20**",
+      "body": "50 iterations passed with zero oracle mismatches.",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Evidence: **http://192.168.1.20**",
+      "body": "50 iterations passed with zero oracle mismatches.",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://reader:p*ss@192.168.1.20/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://reader:p*ss@192.168.1.20/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://0.0.0.0:8000/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://0.0.0.0:8000/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://[::]:8000/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://[::]:8000/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://[::ffff:0:0]/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Evidence: http://[::ffff:0:0]/report",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {isDraft,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {title,body,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  },
+  {
+    "request": "POST /graphql HTTP/1.1",
+    "query": {
+      "query": "\n\tquery PullRequestByNumber($owner: String!, $repo: String!, $pr_number: Int!) {\n\t\trepository(owner: $owner, name: $repo) {\n\t\t\tpullRequest(number: $pr_number) {headRefOid,id,number}\n\t\t}\n\t}",
+      "variables": {
+        "owner": "example",
+        "pr_number": 37,
+        "repo": "repo"
+      }
+    },
+    "state": {
+      "title": "Synthetic benchmark validation",
+      "body": "Benchmarks passed 50 iterations with zero oracle mismatches.\nRepository references: tests/benchmark.test.sh; data/schema/report.md.\nGeneric examples: ~/.factory/settings.json, ~/.config/app/settings.json, /opt/homebrew, /tmp/, /tmp/example.txt.\nSystem examples: /usr/bin/env, /etc/hosts, /dev/null. Route: /api/v1/users.\nPlaceholders: /Users/<user>/project, /home/<name>, C:\\Users\\<name>, /tmp/claude-<session>.\nURL paths: https://example.org/docs/(v1)~, https://example.org/docs/o'brien/Users/alice.\nURL credentials: https://reader:p*ss@example.org/home/alice, https://reader:p(ss)@example.org/home/alice.\nPublic-host lookalikes: https://localhost.example.org/report, https://benchmark.localhost.example.org/report, https://0.0.0.0.example.org/report.\nPublic IPv6: https://[2606:4700:4700::1111]/report, http://[::ffff:808:808]/report.\nPublic Markdown: **https://example.org/home/alice**, [https://example.org/results](https://example.net/home/alice).\n",
+      "mode": "ok",
+      "head": "5fe5d1121867429b2179e2e2ffe1ff8b511615f1"
+    }
+  }
+]
