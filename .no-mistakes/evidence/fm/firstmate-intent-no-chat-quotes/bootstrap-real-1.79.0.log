@@ -1,0 +1,9 @@
+Downloaded official release: https://github.com/kunchenguid/no-mistakes/releases/download/v1.79.0/no-mistakes-v1.79.0-darwin-arm64.tar.gz
+SHA256 verified: 80c2f4b9b3d01cb5d60ca294226b41d7331408e6e5cf0400a576cf3ec25166d7
+$ no-mistakes --version
+no-mistakes version v1.79.0 (fc540ac) 2026-09-19T09:34:44Z
+
+$ FM_BOOTSTRAP_DETECT_ONLY=1 FM_BOOTSTRAP_NETWORK=skip bin/fm-bootstrap.sh
+exit=0
+MISSING: tmux (install: brew install tmux  # or the platform's package manager)
+OUTDATED: no-mistakes (installed: 1.79.0; requires 1.80.0; upgrade: no-mistakes update)

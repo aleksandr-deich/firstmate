@@ -1,0 +1,22 @@
+[
+  {
+    "synthetic_dependency_version": "1.79.4",
+    "bootstrap_diagnostic": [
+      "OUTDATED: no-mistakes (installed: 1.79.4; requires 1.80.0; upgrade: no-mistakes update)"
+    ]
+  },
+  {
+    "synthetic_dependency_version": "1.80.0",
+    "bootstrap_diagnostic": []
+  },
+  {
+    "synthetic_dependency_version": "1.81.0",
+    "bootstrap_diagnostic": []
+  },
+  {
+    "synthetic_dependency_version": "unparseable",
+    "bootstrap_diagnostic": [
+      "OUTDATED: no-mistakes (installed: unparseable; requires 1.80.0; upgrade: no-mistakes update)"
+    ]
+  }
+]

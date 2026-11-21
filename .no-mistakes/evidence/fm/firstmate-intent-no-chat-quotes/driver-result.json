@@ -1,0 +1,7 @@
+{
+  "new_brief": "passed generated interface assertions",
+  "compatibility_overlay": "passed exact multiline private input and publication instruction assertions",
+  "installed_dependency": "accepted",
+  "synthetic_version_probes": "passed supplementary checks",
+  "publication": "not executed: Test phase forbids pipeline control and PR phases"
+}

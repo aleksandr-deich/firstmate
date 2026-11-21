@@ -1,0 +1,14 @@
+[
+  {
+    "official_release": "1.79.0",
+    "sha256": "80c2f4b9b3d01cb5d60ca294226b41d7331408e6e5cf0400a576cf3ec25166d7",
+    "bootstrap_no_mistakes_diagnostics": [
+      "OUTDATED: no-mistakes (installed: 1.79.0; requires 1.80.0; upgrade: no-mistakes update)"
+    ]
+  },
+  {
+    "official_release": "1.80.0",
+    "sha256": "88765daf75f0ac84450ca300095b3aa2c24b11cb9c028a107480ac2c35488ffa",
+    "bootstrap_no_mistakes_diagnostics": []
+  }
+]

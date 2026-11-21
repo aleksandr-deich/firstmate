@@ -1,0 +1,4 @@
+$ ['bin/fm-bootstrap.sh']
+exit=0
+MISSING: tmux (install: brew install tmux  # or the platform's package manager)
+OUTDATED: no-mistakes (installed: unparseable; requires 1.80.0; upgrade: no-mistakes update)
