@@ -1,0 +1,7 @@
+
+--no-publish-intent keeps the generated public Intent section out of the
+PR body for this run. It is tighten-only: it can never publish intent on a
+--
+      --model string                   exact Pi provider/model ID to pin for a new run (overrides agent_config.pi.model)
+      --no-publish-intent              keep the generated Intent section out of the PR body for this run (tighten-only; full intent still reaches every step prompt except PR drafting)
+      --skip string                    comma-separated pipeline steps to skip

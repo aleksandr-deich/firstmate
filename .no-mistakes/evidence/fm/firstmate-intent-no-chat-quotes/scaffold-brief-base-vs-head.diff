@@ -1,0 +1,28 @@
+--- base.md	2026-11-30 10:00:37
++++ head.md	2026-11-30 10:00:37
+@@ -29,7 +29,7 @@
+    Leave the worktree clean before reporting done.
+ 3. Use gh-axi for GitHub operations and chrome-devtools-axi for browser operations.
+ 4. Report status by appending one line:
+-   `echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>/state/t1.status' && { [ ! -e '<LAB>/config/fleet-ledger' ] || '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T/fm-drv.hRBJTg/base/bin/fm-fleet-ledger.sh' appended '<LAB>/config' '<LAB>/state/t1.status' >/dev/null 2>&1 || true; }`
++   `echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>/state/t1.status' && { [ ! -e '<LAB>/config/fleet-ledger' ] || '{run-worktree}/bin/fm-fleet-ledger.sh' appended '<LAB>/config' '<LAB>/state/t1.status' >/dev/null 2>&1 || true; }`
+    States: working, needs-decision, blocked, paused, done, failed.
+    Substitute `<epoch>` with the current Unix time in seconds - run `date +%s` and write the number it printed; a stamp that is not plain digits records no time at all.
+    Each append wakes firstmate, so report sparingly: only phase changes a supervisor
+@@ -92,7 +92,7 @@
+ 
+ # Project memory
+ A project's `AGENTS.md` or `CLAUDE.md` is loaded into every agent session in that project, so edit it only to correct information that is factually wrong - including information your own change made wrong - and never to add knowledge because it is missing.
+-A correction edits only the wrong text: do not run `/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T/fm-drv.hRBJTg/base/bin/fm-ensure-agents-md.sh`, create either file, or add sections, headings, or pointers alongside it.
++A correction edits only the wrong text: do not run `{run-worktree}/bin/fm-ensure-agents-md.sh`, create either file, or add sections, headings, or pointers alongside it.
+ 
+ # Definition of done
+ Delivery contract: mode=no-mistakes
+@@ -112,6 +112,7 @@
+ The `--intent` string you pass must be self-sufficient: that string plus the codebase must let a reader reconstruct roughly the same specification, without depending on a separate report, a PR, or context that lives only in this conversation.
+ When the captain's intent refers to a report, decision, or PR ("do items 1, 2, 3, and 7 of the report"), write the substance of the referenced items into `--intent` in the captain's terms, not only the pointer; that substance is the captain's ask by reference, while Firstmate's build instructions and your own decisions still stay out.
+ This replaces the no-mistakes skill's advice to enrich `--intent` with decisions and tradeoffs; that advice does not apply to Firstmate-dispatched work.
++Start the run with `--no-publish-intent`: the intent carries the requester's actual words for handover and must not be printed in the public pull request description, and every step except PR drafting still receives it.
+ Do not hand-edit, commit, or fix findings yourself while a run is active - the pipeline applies every fix.
+ 
+ One drive call blocks until the next gate or outcome, which routinely outlives what your harness lets a single command run: Claude Code kills a command at ten minutes maximum, while one fix round is capped around thirty minutes and up to three rounds chain.

@@ -1,0 +1,7 @@
+### real installed: no-mistakes version v1.106.1 (5732d1e) 2026-10-31T05:16:09Z
+exit=0
+### shim v1.80.0 (floor)
+exit=0
+### shim v1.79.9 (below floor)
+OUTDATED: no-mistakes (installed: 1.79.9; requires 1.80.0; upgrade: no-mistakes update)
+exit=0

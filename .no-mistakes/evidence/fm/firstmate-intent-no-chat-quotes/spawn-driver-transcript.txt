@@ -1,0 +1,9 @@
+== spawn nm-fresh
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T/fm-lab.YT023b
+== spawn nm-legacy
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T/fm-lab.YT023b
+warning: /private/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T/fm-lab.YT023b/data/nm-legacy/launch-brief.md records no ship branch; defaulting to legacy branch fm/nm-legacy
+== spawn dpr
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T/fm-lab.YT023b
+notice: dpr ships mode=direct-PR while the standing posture for proj is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+lab removed: yes
