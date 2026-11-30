@@ -1,0 +1,4 @@
+## Long single-line performance (FM_HOME=/srv/h)
+[comma.txt 12001 bytes] exit=0 seconds=0.08
+[words.txt 6001 bytes] exit=0 seconds=0.04
+[longpriv.txt 40537 bytes] exit=1 seconds=0.18

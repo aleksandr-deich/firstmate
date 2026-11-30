@@ -1,0 +1,24 @@
+## Shared checker: flagged vs clean synthetic publication text (FM_HOME=<lab home>)
+[personal home path] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[linux home] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[session tmp dir] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[private-network URL] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[localhost subdomain] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[unspecified addr] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[quoted scheme-relative html] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[json scheme-relative] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[private firstmate data label] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[configured home data (adb-axi bench style)] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[configured home dot spelling] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[configured home sentence end] exit=1 input=unchanged stderr_echoes_input=0 stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+-- clean / safe generic examples (must exit 0) --
+[tilde path] exit=0 input=unchanged stderr_echoes_input=0 stderr: 
+[system paths] exit=0 input=unchanged stderr_echoes_input=0 stderr: 
+[bare tmp file] exit=0 input=unchanged stderr_echoes_input=0 stderr: 
+[repo-relative] exit=0 input=unchanged stderr_echoes_input=0 stderr: 
+[public URL] exit=0 input=unchanged stderr_echoes_input=0 stderr: 
+[self-contained fact] exit=0 input=unchanged stderr_echoes_input=0 stderr: 
+[placeholder] exit=0 input=unchanged stderr_echoes_input=0 stderr: 
+-- unreadable input --
+error: publication text is unreadable
+[missing file] exit=1

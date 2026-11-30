@@ -1,0 +1,29 @@
+## Relay dry-run (FMX_DRY_RUN=1, disposable lab FM_HOME) - answer and --followup
+[answer] text=Private proof: ~/private/report.md -> exit=1 x-outbox=absent stderr_echoes=0
+   stdout: 
+   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[answer] text=Evidence: http://192.168.1.20/report -> exit=1 x-outbox=absent stderr_echoes=0
+   stdout: 
+   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[answer] text=Benchmark report: <lab-home>/data/adb-axi-bench/report.md -> exit=1 x-outbox=absent stderr_echoes=0
+   stdout: 
+   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[answer] text=Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999 -> exit=0 x-outbox=present stderr_echoes=1
+   stdout: example-request 
+   stderr: fm-x-reply: DRY RUN - would POST to https://myfirstmate.io/connector/answer (recorded: state/x-outbox/example-request.json): Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999 
+[followup] text=Private proof: ~/private/report.md -> exit=1 x-outbox=present stderr_echoes=0
+   stdout: 
+   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[followup] text=Evidence: http://192.168.1.20/report -> exit=1 x-outbox=present stderr_echoes=0
+   stdout: 
+   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[followup] text=Benchmark report: <lab-home>/data/adb-axi-bench/report.md -> exit=1 x-outbox=present stderr_echoes=0
+   stdout: 
+   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
+[followup] text=Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999 -> exit=0 x-outbox=present stderr_echoes=1
+   stdout: example-request 
+   stderr: fm-x-reply: DRY RUN - would POST to https://myfirstmate.io/connector/followup (recorded: state/x-outbox/example-request.json): Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999 
+## Recorded dry-run outbox after all 8 calls (x-outbox first appeared on the clean answer; the later follow-up refusals did not write to it)
+{"request_id":"example-request","text":"Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999","endpoint":"followup"}
+
+0
