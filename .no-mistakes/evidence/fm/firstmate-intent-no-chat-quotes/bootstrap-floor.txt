@@ -1,0 +1,4 @@
+### real no-mistakes on PATH (no-mistakes version v1.106.1 (5732d1e) 2026-10-31T05:16:09Z)
+(no no-mistakes diagnostic: floor satisfied)
+### fake no-mistakes v1.79.9 shadowing PATH
+OUTDATED: no-mistakes (installed: 1.79.9; requires 1.80.0; upgrade: no-mistakes update)

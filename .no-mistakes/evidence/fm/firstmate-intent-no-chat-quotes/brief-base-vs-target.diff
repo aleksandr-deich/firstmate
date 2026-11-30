@@ -1,0 +1,10 @@
+32c32
+<    `echo "{state} [at=<epoch>]: {one short line}" >> '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T//fm-lab.b6nM0I/state/ID.status' && { [ ! -e '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T//fm-lab.b6nM0I/config/fleet-ledger' ] || '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T/fm-base.JwxhA0/bin/fm-fleet-ledger.sh' appended '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T//fm-lab.b6nM0I/config' '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T//fm-lab.b6nM0I/state/ID.status' >/dev/null 2>&1 || true; }`
+---
+>    `echo "{state} [at=<epoch>]: {one short line}" >> '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T//fm-lab.b6nM0I/state/ID.status' && { [ ! -e '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T//fm-lab.b6nM0I/config/fleet-ledger' ] || '{run-worktree}/bin/fm-fleet-ledger.sh' appended '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T//fm-lab.b6nM0I/config' '/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T//fm-lab.b6nM0I/state/ID.status' >/dev/null 2>&1 || true; }`
+95c95
+< A correction edits only the wrong text: do not run `/var/folders/gm/jxv6jmtn59bb_t0zy3jncl9r0000gn/T/fm-base.JwxhA0/bin/fm-ensure-agents-md.sh`, create either file, or add sections, headings, or pointers alongside it.
+---
+> A correction edits only the wrong text: do not run `{run-worktree}/bin/fm-ensure-agents-md.sh`, create either file, or add sections, headings, or pointers alongside it.
+114a115
+> Start the run with `--no-publish-intent`: the intent carries the requester's actual words for handover and must not be printed in the public pull request description, and every step except PR drafting still receives it.
