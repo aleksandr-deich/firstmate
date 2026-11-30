@@ -1,29 +1,29 @@
-## Relay dry-run (FMX_DRY_RUN=1, disposable lab FM_HOME) - answer and --followup
-[answer] text=Private proof: ~/private/report.md -> exit=1 x-outbox=absent stderr_echoes=0
-   stdout: 
-   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
-[answer] text=Evidence: http://192.168.1.20/report -> exit=1 x-outbox=absent stderr_echoes=0
-   stdout: 
-   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
-[answer] text=Benchmark report: <lab-home>/data/adb-axi-bench/report.md -> exit=1 x-outbox=absent stderr_echoes=0
-   stdout: 
-   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
-[answer] text=Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999 -> exit=0 x-outbox=present stderr_echoes=1
-   stdout: example-request 
-   stderr: fm-x-reply: DRY RUN - would POST to https://myfirstmate.io/connector/answer (recorded: state/x-outbox/example-request.json): Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999 
-[followup] text=Private proof: ~/private/report.md -> exit=1 x-outbox=present stderr_echoes=0
-   stdout: 
-   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
-[followup] text=Evidence: http://192.168.1.20/report -> exit=1 x-outbox=present stderr_echoes=0
-   stdout: 
-   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
-[followup] text=Benchmark report: <lab-home>/data/adb-axi-bench/report.md -> exit=1 x-outbox=present stderr_echoes=0
-   stdout: 
-   stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL 
-[followup] text=Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999 -> exit=0 x-outbox=present stderr_echoes=1
-   stdout: example-request 
-   stderr: fm-x-reply: DRY RUN - would POST to https://myfirstmate.io/connector/followup (recorded: state/x-outbox/example-request.json): Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999 
-## Recorded dry-run outbox after all 8 calls (x-outbox first appeared on the clean answer; the later follow-up refusals did not write to it)
-{"request_id":"example-request","text":"Benchmark: 50 iterations passed without oracle mismatches. Details: https://github.com/kunchenguid/firstmate/pull/6999","endpoint":"followup"}
+## Relay dry-run (FMX_DRY_RUN=1, FM_HOME=<LAB>)
+# answer (answer) - flagged text
+error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1
+outbox: nothing recorded for req-flag
+# (answer) - clean text
+fm-x-reply: DRY RUN - would POST to https://myfirstmate.io/connector/answer (recorded: state/x-outbox/req-clean.json): The benchmark ran 50 iterations with zero oracle mismatches; config lives in ~/firstmate/config/.
+req-clean
+exit=0
+{"request_id":"req-clean","text":"The benchmark ran 50 iterations with zero oracle mismatches; config lives in ~/firstmate/config/."}
 
-0
+# answer --followup - flagged text
+error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1
+outbox: nothing recorded for req-flag
+# --followup - clean text
+fm-x-reply: refusing follow-up for req-clean--followup: could not authoritatively determine both the reply platform and explicit budget (local per-request context was incomplete). Hold and retry once both values are recoverable.
+exit=8
+
+# followup - clean text with platform/budget context (FMX_REPLY_PLATFORM=x FMX_REPLY_MAX_CHARS=280)
+fm-x-reply: DRY RUN - would POST to https://myfirstmate.io/connector/followup (recorded: state/x-outbox/req-fu.json): Follow-up: the fix shipped; config lives in ~/firstmate/config/.
+req-fu
+exit=0
+{"request_id":"req-fu","text":"Follow-up: the fix shipped; config lives in ~/firstmate/config/.","endpoint":"followup"}
+
+# followup - flagged text with same context
+error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1
+outbox: nothing recorded for req-fu2

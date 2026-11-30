@@ -1,0 +1,14 @@
+ok - private references are rejected without disclosure or mutation
+ok - placeholder-spelled evidence citations stay refused without rewrite advice
+ok - generic Firstmate config and projects examples remain valid
+ok - repository paths, public URLs, system examples and useful facts survive
+ok - configured and overridden private directories are refused at their boundaries
+ok - Markdown and redundant separators cannot conceal private roots
+ok - relative homes and directory overrides protect canonical private references
+ok - configured and canonical private spellings receive the same refusal
+ok - complete quoted and unquoted private roots retain spaces during normalization
+ok - complete configured roots match directory punctuation without tokenizing it
+ok - multi-kilobyte single-line text is checked in linear passes
+ok - both generated delivery paths execute the same publication policy
+ok - answer and followup refuse private text before their publication boundary
+bash tests/$t.test.sh  12.25s user 12.30s system 82% cpu 29.769 total

@@ -1,0 +1,37 @@
+## Checker CLI transcript (FM_HOME=<disposable lab home>)
+# safe generic examples (expect exit 0)
+exit=0  text: Enable it with touch ~/firstmate/config/ready-after-green
+exit=0  text: Clone into ~/firstmate/projects/foo/
+exit=0  text: Settings live in /Users/<user>/firstmate/config/
+exit=0  text: Edit ~/.config/app/settings.toml
+exit=0  text: Binary lives in /usr/local/bin/tool
+exit=0  text: Scratch file /tmp/output.log
+exit=0  text: Source: src/home/components/
+exit=0  text: Docs: https://github.com/kunchenguid/firstmate/pull/6999
+exit=0  text: Benchmarks passed 50 iterations with zero oracle mismatches.
+# private references (expect exit 1, no echo)
+exit=1  text: Private proof: ~/AI/firstmate/data/adb-axi-bench/report.md
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: Benchmark report: <LAB>/data/bench/report.md
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: Benchmark report: <LAB>/./data/bench/report.md
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: Report: ~/firstmate/data/<task>/report.md
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: Status: ~/firstmate/state/<task>.status
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: Temp: /var/folders/ab/xyz/T/report.txt
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: Temp: /tmp/claude-501/scratch/out.md
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: See http://192.168.1.20/report
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: See http://localhost:8080/report
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: <a href="//10.0.0.5/report">x</a>
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+exit=1  text: Path ~/work/report.md
+    stderr: error: publication text contains a local or private reference at line 1; retain evidence privately and supply public facts or a verified public URL
+# unreadable input
+error: publication text is unreadable
+exit=1
